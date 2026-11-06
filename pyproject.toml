@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/ACftw123765/honest-alpha"
+Repository = "https://github.com/acftw/honest-alpha"
 
 [project.optional-dependencies]
 dev = ["pytest>=7.4", "ruff>=0.5"]

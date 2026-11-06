@@ -1,6 +1,6 @@
 # honest-alpha
 
-[![CI](https://github.com/ACftw123765/honest-alpha/actions/workflows/ci.yml/badge.svg)](https://github.com/ACftw123765/honest-alpha/actions)
+[![CI](https://github.com/acftw/honest-alpha/actions/workflows/ci.yml/badge.svg)](https://github.com/acftw/honest-alpha/actions)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Tests: 119](https://img.shields.io/badge/tests-119%20passing-brightgreen.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)
@@ -224,7 +224,7 @@ resamples) gives a confidence interval for the out-of-sample Sharpe ratio.
 ## Quickstart
 
 ```bash
-git clone https://github.com/ACftw123765/honest-alpha.git
+git clone https://github.com/acftw/honest-alpha.git
 cd honest-alpha
 python -m venv .venv
 source .venv/bin/activate           # Windows: .venv\Scripts\activate

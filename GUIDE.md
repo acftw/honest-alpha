@@ -486,7 +486,7 @@ git add .
 git status            # check: no .venv, no __pycache__, no .DS_Store in the list
 git commit -m "Backtest auditor for Indian markets, with a NIFTY 50 survivorship study"
 git branch -M main
-git remote add origin https://github.com/ACftw123765/honest-alpha.git
+git remote add origin https://github.com/acftw/honest-alpha.git
 git push -u origin main
 ```
 
