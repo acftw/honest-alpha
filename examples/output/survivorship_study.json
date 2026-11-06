@@ -1,0 +1,1256 @@
+{
+  "period": [
+    "2016-04-01",
+    "2026-10-23"
+  ],
+  "n_strategies": 28,
+  "cost_model": {
+    "model": "IndianEquityDeliveryCosts",
+    "buy_rate_pct": 0.1687,
+    "sell_rate_pct": 0.1537,
+    "round_trip_pct": 0.3225,
+    "slippage_assumption_pct": 0.05,
+    "capital_inr": 1000000
+  },
+  "benchmarks": {
+    "pit_buy_hold_net": {
+      "cagr": 0.11848333166987124,
+      "sharpe": 0.4406560529588968,
+      "vol": 0.16325919900042246,
+      "max_drawdown": -0.40304754633688555
+    },
+    "pit_buy_hold_gross": {
+      "cagr": 0.11890690162044182,
+      "sharpe": 0.4430263827057022,
+      "vol": 0.16325471304004632,
+      "max_drawdown": -0.40271228877501153
+    },
+    "survivor_buy_hold_gross": {
+      "cagr": 0.1909732072721846,
+      "sharpe": 0.8268119049981388,
+      "vol": 0.16470523697834247,
+      "max_drawdown": -0.38927565417592014
+    },
+    "pit_buy_hold_net_no_cash_interest_cagr": 0.11848333166987124,
+    "cash_cagr": 0.05603326808384068,
+    "survivorship_bias_cagr": 0.07206630565174277,
+    "groups": {
+      "future_members": {
+        "cagr": 0.45096410476408244,
+        "avg_stocks": 8.522005357826254
+      },
+      "later_removed": {
+        "cagr": -0.006922195652608987,
+        "avg_stocks": 10.65556831228473
+      },
+      "both": {
+        "cagr": 0.14733390008090064,
+        "avg_stocks": 39.48641408342901
+      }
+    },
+    "nifty_index_overlap": {
+      "period": [
+        "2016-04-04",
+        "2026-04-13"
+      ],
+      "index_cagr": 0.11912664520798177,
+      "pit_cagr": 0.13211948254625772,
+      "survivor_cagr": 0.20764977649337335,
+      "pit_daily_corr": 0.9550679409532464,
+      "survivor_daily_corr": 0.9484654153215886
+    }
+  },
+  "strategies": [
+    {
+      "strategy": "Supertrend(7,3)",
+      "family": "Supertrend",
+      "survivor_gross_cagr": 0.14199349132173533,
+      "survivor_gross_sharpe": 1.0047132567055215,
+      "pit_gross_cagr": 0.09631072372904503,
+      "pit_gross_sharpe": 0.5229139311793547,
+      "pit_net_cagr": 0.08191130287129833,
+      "pit_net_sharpe": 0.3522107046537315,
+      "pit_net_max_drawdown": -0.11901059931953029,
+      "survivorship_inflation_cagr": 0.0456827675926903,
+      "fee_drag_cagr": 0.014399420857746703,
+      "exposure": 0.5470013432085427,
+      "turnover_per_year": 6.557272383012478,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.055382551145262804
+    },
+    {
+      "strategy": "Supertrend(10,2)",
+      "family": "Supertrend",
+      "survivor_gross_cagr": 0.13868591571327538,
+      "survivor_gross_sharpe": 0.9919543373649687,
+      "pit_gross_cagr": 0.09562176454513471,
+      "pit_gross_sharpe": 0.5155436971689645,
+      "pit_net_cagr": 0.07036919516646911,
+      "pit_net_sharpe": 0.21382960548651536,
+      "pit_net_max_drawdown": -0.09679667672333336,
+      "survivorship_inflation_cagr": 0.04306415116814066,
+      "fee_drag_cagr": 0.0252525693786656,
+      "exposure": 0.5329563344664312,
+      "turnover_per_year": 11.608012920917417,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.04339670268647433
+    },
+    {
+      "strategy": "Supertrend(10,3)",
+      "family": "Supertrend",
+      "survivor_gross_cagr": 0.13977453412416518,
+      "survivor_gross_sharpe": 0.9735244134206368,
+      "pit_gross_cagr": 0.09603601281931207,
+      "pit_gross_sharpe": 0.5174926033488639,
+      "pit_net_cagr": 0.08172107192420741,
+      "pit_net_sharpe": 0.3486071085839252,
+      "pit_net_max_drawdown": -0.11212334797895496,
+      "survivorship_inflation_cagr": 0.04373852130485312,
+      "fee_drag_cagr": 0.014314940895104655,
+      "exposure": 0.5485414556178385,
+      "turnover_per_year": 6.520001654567365,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.055287398767832174
+    },
+    {
+      "strategy": "Supertrend(14,3)",
+      "family": "Supertrend",
+      "survivor_gross_cagr": 0.13735992684266152,
+      "survivor_gross_sharpe": 0.9451627079977617,
+      "pit_gross_cagr": 0.09558212458174453,
+      "pit_gross_sharpe": 0.5085539287347994,
+      "pit_net_cagr": 0.0811871335392329,
+      "pit_net_sharpe": 0.34003406631102506,
+      "pit_net_max_drawdown": -0.10781244282411628,
+      "survivorship_inflation_cagr": 0.041777802260916985,
+      "fee_drag_cagr": 0.014394991042511629,
+      "exposure": 0.5479550963133054,
+      "turnover_per_year": 6.559091372747349,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.05474104380464051
+    },
+    {
+      "strategy": "Supertrend(20,3)",
+      "family": "Supertrend",
+      "survivor_gross_cagr": 0.1387358753675325,
+      "survivor_gross_sharpe": 0.9504825537579609,
+      "pit_gross_cagr": 0.09606987336102146,
+      "pit_gross_sharpe": 0.5090497231532244,
+      "pit_net_cagr": 0.08162524048020958,
+      "pit_net_sharpe": 0.3420589526899839,
+      "pit_net_max_drawdown": -0.11123894745254559,
+      "survivorship_inflation_cagr": 0.04266600200651105,
+      "fee_drag_cagr": 0.01444463288081188,
+      "exposure": 0.5504360550190227,
+      "turnover_per_year": 6.579694215662725,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.05531017440333219
+    },
+    {
+      "strategy": "EMA 5/13",
+      "family": "EMA crossover",
+      "survivor_gross_cagr": 0.1455651389179815,
+      "survivor_gross_sharpe": 1.0504504031435598,
+      "pit_gross_cagr": 0.09710884474949366,
+      "pit_gross_sharpe": 0.5252289758650509,
+      "pit_net_cagr": 0.05716854868986032,
+      "pit_net_sharpe": 0.053833309935113705,
+      "pit_net_max_drawdown": -0.14357753349152247,
+      "survivorship_inflation_cagr": 0.048456294168487846,
+      "fee_drag_cagr": 0.03994029605963334,
+      "exposure": 0.546471113512378,
+      "turnover_per_year": 18.504062861489746,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.03129267943559788
+    },
+    {
+      "strategy": "EMA 9/21",
+      "family": "EMA crossover",
+      "survivor_gross_cagr": 0.16253396469224368,
+      "survivor_gross_sharpe": 1.1922699249359545,
+      "pit_gross_cagr": 0.1123115468890421,
+      "pit_gross_sharpe": 0.6876812698891887,
+      "pit_net_cagr": 0.08875848042897672,
+      "pit_net_sharpe": 0.4209638013156909,
+      "pit_net_max_drawdown": -0.12299549767058515,
+      "survivorship_inflation_cagr": 0.05022241780320158,
+      "fee_drag_cagr": 0.023553066460065386,
+      "exposure": 0.5594627165829977,
+      "turnover_per_year": 10.644950661901948,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.0628788091286625
+    },
+    {
+      "strategy": "EMA 12/26",
+      "family": "EMA crossover",
+      "survivor_gross_cagr": 0.15953624977819514,
+      "survivor_gross_sharpe": 1.1436984486114288,
+      "pit_gross_cagr": 0.1081801014965158,
+      "pit_gross_sharpe": 0.6363202201002119,
+      "pit_net_cagr": 0.09001437436596826,
+      "pit_net_sharpe": 0.43213223785319177,
+      "pit_net_max_drawdown": -0.12672956016865278,
+      "survivorship_inflation_cagr": 0.05135614828167934,
+      "fee_drag_cagr": 0.018165727130547538,
+      "exposure": 0.5664834200040524,
+      "turnover_per_year": 8.20401492666303,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.06446116489105913
+    },
+    {
+      "strategy": "EMA 20/50",
+      "family": "EMA crossover",
+      "survivor_gross_cagr": 0.14815446269474286,
+      "survivor_gross_sharpe": 0.9722976790812026,
+      "pit_gross_cagr": 0.09587095630777287,
+      "pit_gross_sharpe": 0.4811409245770968,
+      "pit_net_cagr": 0.08546166805684807,
+      "pit_net_sharpe": 0.36828125463252576,
+      "pit_net_max_drawdown": -0.14629601980887041,
+      "survivorship_inflation_cagr": 0.05228350638696999,
+      "fee_drag_cagr": 0.010409288250924797,
+      "exposure": 0.5885347020553344,
+      "turnover_per_year": 4.720649584385087,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.061255113405737305
+    },
+    {
+      "strategy": "SMA 20/100",
+      "family": "Golden cross",
+      "survivor_gross_cagr": 0.13611473778314598,
+      "survivor_gross_sharpe": 0.8327972718550426,
+      "pit_gross_cagr": 0.08764115961640062,
+      "pit_gross_sharpe": 0.3843243446429774,
+      "pit_net_cagr": 0.08008644881061189,
+      "pit_net_sharpe": 0.3038799998193734,
+      "pit_net_max_drawdown": -0.14304311441897433,
+      "survivorship_inflation_cagr": 0.04847357816674536,
+      "fee_drag_cagr": 0.0075547108057887336,
+      "exposure": 0.5903146409731136,
+      "turnover_per_year": 3.453222083814367,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.05609579771536466
+    },
+    {
+      "strategy": "Golden cross 50/200",
+      "family": "Golden cross",
+      "survivor_gross_cagr": 0.12699655075364125,
+      "survivor_gross_sharpe": 0.6679735241725588,
+      "pit_gross_cagr": 0.08165342893214134,
+      "pit_gross_sharpe": 0.29844007640250103,
+      "pit_net_cagr": 0.07828473891485088,
+      "pit_net_sharpe": 0.2659824202221764,
+      "pit_net_max_drawdown": -0.22267170130361724,
+      "survivorship_inflation_cagr": 0.04534312182149991,
+      "fee_drag_cagr": 0.0033686900172904544,
+      "exposure": 0.624230581631811,
+      "turnover_per_year": 1.55334298910085,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.05639027789429352
+    },
+    {
+      "strategy": "SMA 100/250",
+      "family": "Golden cross",
+      "survivor_gross_cagr": 0.14229517384864954,
+      "survivor_gross_sharpe": 0.7751057740235645,
+      "pit_gross_cagr": 0.09641128445622904,
+      "pit_gross_sharpe": 0.42646255457340015,
+      "pit_net_cagr": 0.09398805462403859,
+      "pit_net_sharpe": 0.40431531096899265,
+      "pit_net_max_drawdown": -0.1870061456847758,
+      "survivorship_inflation_cagr": 0.045883889392420496,
+      "fee_drag_cagr": 0.0024232298321904544,
+      "exposure": 0.6398605764540798,
+      "turnover_per_year": 1.0944378645605406,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.07274536981289503
+    },
+    {
+      "strategy": "RSI(14) 30/70",
+      "family": "RSI",
+      "survivor_gross_cagr": 0.10471194213883517,
+      "survivor_gross_sharpe": 0.4908564319540075,
+      "pit_gross_cagr": 0.08998023712027026,
+      "pit_gross_sharpe": 0.34992576613283544,
+      "pit_net_cagr": 0.08581221262677419,
+      "pit_net_sharpe": 0.31424634327960504,
+      "pit_net_max_drawdown": -0.3281922277786179,
+      "survivorship_inflation_cagr": 0.014731705018564911,
+      "fee_drag_cagr": 0.00416802449349607,
+      "exposure": 0.39071145029002813,
+      "turnover_per_year": 1.8813179749699351,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.0502741678263845
+    },
+    {
+      "strategy": "RSI(14) 30/50",
+      "family": "RSI",
+      "survivor_gross_cagr": 0.06273363459009507,
+      "survivor_gross_sharpe": 0.12230926141261528,
+      "pit_gross_cagr": 0.06488997790095197,
+      "pit_gross_sharpe": 0.1480426294579746,
+      "pit_net_cagr": 0.05867805365436274,
+      "pit_net_sharpe": 0.07250105135706707,
+      "pit_net_max_drawdown": -0.28690520100997474,
+      "survivorship_inflation_cagr": -0.002156343310856901,
+      "fee_drag_cagr": 0.006211924246589229,
+      "exposure": 0.12537973781169567,
+      "turnover_per_year": 2.9340304423469044,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.009445491290730246
+    },
+    {
+      "strategy": "RSI(14) 20/80",
+      "family": "RSI",
+      "survivor_gross_cagr": 0.10908225741010225,
+      "survivor_gross_sharpe": 0.6736168919992647,
+      "pit_gross_cagr": 0.09528721926776496,
+      "pit_gross_sharpe": 0.4946296134863452,
+      "pit_net_cagr": 0.09452632012999085,
+      "pit_net_sharpe": 0.48601373733547465,
+      "pit_net_max_drawdown": -0.2482468413110459,
+      "survivorship_inflation_cagr": 0.01379503814233729,
+      "fee_drag_cagr": 0.000760899137774107,
+      "exposure": 0.2897618994019345,
+      "turnover_per_year": 0.3290886530537003,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": true,
+      "pit_net_cagr_no_cash_interest": 0.05251733069329134
+    },
+    {
+      "strategy": "RSI(14) 35/65",
+      "family": "RSI",
+      "survivor_gross_cagr": 0.10937246507902398,
+      "survivor_gross_sharpe": 0.515920180482092,
+      "pit_gross_cagr": 0.09588692209382144,
+      "pit_gross_sharpe": 0.3916434805379139,
+      "pit_net_cagr": 0.08818194047812744,
+      "pit_net_sharpe": 0.3279552406180906,
+      "pit_net_max_drawdown": -0.3397601257518247,
+      "survivorship_inflation_cagr": 0.013485542985202548,
+      "fee_drag_cagr": 0.007704981615693995,
+      "exposure": 0.4166025078228767,
+      "turnover_per_year": 3.50957364335588,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.054185741791936026
+    },
+    {
+      "strategy": "MACD(12,26,9)",
+      "family": "MACD",
+      "survivor_gross_cagr": 0.1366176419941849,
+      "survivor_gross_sharpe": 0.9640367589336207,
+      "pit_gross_cagr": 0.1024786496568133,
+      "pit_gross_sharpe": 0.5710150593941768,
+      "pit_net_cagr": 0.060062783796938524,
+      "pit_net_sharpe": 0.08817920019969885,
+      "pit_net_max_drawdown": -0.11244432657810077,
+      "survivorship_inflation_cagr": 0.03413899233737161,
+      "fee_drag_cagr": 0.04241586585987478,
+      "exposure": 0.4996596204497874,
+      "turnover_per_year": 19.586250387019525,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.03154408004283216
+    },
+    {
+      "strategy": "MACD(8,17,9)",
+      "family": "MACD",
+      "survivor_gross_cagr": 0.1304229351678341,
+      "survivor_gross_sharpe": 0.8708425739905582,
+      "pit_gross_cagr": 0.09470436134689542,
+      "pit_gross_sharpe": 0.4755705894190939,
+      "pit_net_cagr": 0.04046867708276225,
+      "pit_net_sharpe": -0.1366033484314497,
+      "pit_net_max_drawdown": -0.20080655925137125,
+      "survivorship_inflation_cagr": 0.03571857382093868,
+      "fee_drag_cagr": 0.054235684264133166,
+      "exposure": 0.5006830102879269,
+      "turnover_per_year": 25.402488625389253,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.012556377938381935
+    },
+    {
+      "strategy": "MACD(5,35,5)",
+      "family": "MACD",
+      "survivor_gross_cagr": 0.14217616784001774,
+      "survivor_gross_sharpe": 1.0005701923124533,
+      "pit_gross_cagr": 0.0981985652106061,
+      "pit_gross_sharpe": 0.5148812790320585,
+      "pit_net_cagr": 0.025721800709160414,
+      "pit_net_sharpe": -0.3089624327500653,
+      "pit_net_max_drawdown": -0.25535291951225625,
+      "survivorship_inflation_cagr": 0.04397760262941164,
+      "fee_drag_cagr": 0.07247676450144569,
+      "exposure": 0.5015528691384707,
+      "turnover_per_year": 34.132043096472046,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": -0.0017206157294672453
+    },
+    {
+      "strategy": "Bollinger(20,2)",
+      "family": "Bollinger",
+      "survivor_gross_cagr": 0.06303048087700636,
+      "survivor_gross_sharpe": 0.12049537389625735,
+      "pit_gross_cagr": 0.05812136647723465,
+      "pit_gross_sharpe": 0.06830732041536133,
+      "pit_net_cagr": 0.04084962423018057,
+      "pit_net_sharpe": -0.11655522661993699,
+      "pit_net_max_drawdown": -0.31253124687561085,
+      "survivorship_inflation_cagr": 0.004909114399771708,
+      "fee_drag_cagr": 0.017271742247054078,
+      "exposure": 0.23995347545830426,
+      "turnover_per_year": 8.247150968947112,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": -0.001345884554097676
+    },
+    {
+      "strategy": "Bollinger(20,2.5)",
+      "family": "Bollinger",
+      "survivor_gross_cagr": 0.060045759177354885,
+      "survivor_gross_sharpe": 0.09045118400413696,
+      "pit_gross_cagr": 0.05952065939744111,
+      "pit_gross_sharpe": 0.08317505727102374,
+      "pit_net_cagr": 0.050303875567304646,
+      "pit_net_sharpe": -0.039742727559498044,
+      "pit_net_max_drawdown": -0.26265786913197176,
+      "survivorship_inflation_cagr": 0.0005250997799137735,
+      "fee_drag_cagr": 0.009216783830136466,
+      "exposure": 0.13681411944800884,
+      "turnover_per_year": 4.377714336002675,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.002065584641647078
+    },
+    {
+      "strategy": "Bollinger(10,1.5)",
+      "family": "Bollinger",
+      "survivor_gross_cagr": 0.09125684782877497,
+      "survivor_gross_sharpe": 0.4102491891060549,
+      "pit_gross_cagr": 0.07510945621527343,
+      "pit_gross_sharpe": 0.24367820083518324,
+      "pit_net_cagr": 0.030847799296429335,
+      "pit_net_sharpe": -0.21827548158070456,
+      "pit_net_max_drawdown": -0.31547735769531293,
+      "survivorship_inflation_cagr": 0.01614739161350154,
+      "fee_drag_cagr": 0.044261656918844094,
+      "exposure": 0.30596354577039386,
+      "turnover_per_year": 21.05740473789579,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": -0.00740155242940832
+    },
+    {
+      "strategy": "Breakout 20/10",
+      "family": "Breakout",
+      "survivor_gross_cagr": 0.11491546850896062,
+      "survivor_gross_sharpe": 0.8492769120129621,
+      "pit_gross_cagr": 0.08263025927862766,
+      "pit_gross_sharpe": 0.42489563317648443,
+      "pit_net_cagr": 0.06557701508971059,
+      "pit_net_sharpe": 0.17436142240499797,
+      "pit_net_max_drawdown": -0.10847211929526213,
+      "survivorship_inflation_cagr": 0.032285209230332956,
+      "fee_drag_cagr": 0.01705324418891707,
+      "exposure": 0.42365712913561915,
+      "turnover_per_year": 7.888550135501117,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.03254528264721568
+    },
+    {
+      "strategy": "Breakout 55/20",
+      "family": "Breakout",
+      "survivor_gross_cagr": 0.10396865493224716,
+      "survivor_gross_sharpe": 0.718650734142237,
+      "pit_gross_cagr": 0.06895340270842576,
+      "pit_gross_sharpe": 0.23364836235799824,
+      "pit_net_cagr": 0.0606682105575318,
+      "pit_net_sharpe": 0.10371110869096636,
+      "pit_net_max_drawdown": -0.08046243341832104,
+      "survivorship_inflation_cagr": 0.0350152522238214,
+      "fee_drag_cagr": 0.00828519215089396,
+      "exposure": 0.38935833652251567,
+      "turnover_per_year": 3.8691396550285413,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.025929404062178474
+    },
+    {
+      "strategy": "52-week high breakout",
+      "family": "Breakout",
+      "survivor_gross_cagr": 0.10396996910927414,
+      "survivor_gross_sharpe": 0.7133468883948622,
+      "pit_gross_cagr": 0.07234830498555778,
+      "pit_gross_sharpe": 0.29982254806454484,
+      "pit_net_cagr": 0.0692794026519743,
+      "pit_net_sharpe": 0.2491909987127582,
+      "pit_net_max_drawdown": -0.09742129859548965,
+      "survivorship_inflation_cagr": 0.031621664123716364,
+      "fee_drag_cagr": 0.0030689023335834786,
+      "exposure": 0.34711315218777905,
+      "turnover_per_year": 1.4321759994147496,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.031921288648671275
+    },
+    {
+      "strategy": "Price above SMA 50",
+      "family": "Trend filter",
+      "survivor_gross_cagr": 0.16467795442265598,
+      "survivor_gross_sharpe": 1.2159085713991802,
+      "pit_gross_cagr": 0.112668041953919,
+      "pit_gross_sharpe": 0.6969697227507282,
+      "pit_net_cagr": 0.07536464706631585,
+      "pit_net_sharpe": 0.26848205014636967,
+      "pit_net_max_drawdown": -0.13975918590621939,
+      "survivorship_inflation_cagr": 0.052009912468736985,
+      "fee_drag_cagr": 0.03730339488760315,
+      "exposure": 0.565019397732304,
+      "turnover_per_year": 17.00618049818272,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.050040988817648735
+    },
+    {
+      "strategy": "Price above SMA 100",
+      "family": "Trend filter",
+      "survivor_gross_cagr": 0.15345982996433705,
+      "survivor_gross_sharpe": 1.0492204841933788,
+      "pit_gross_cagr": 0.10027928252427776,
+      "pit_gross_sharpe": 0.5411254206351118,
+      "pit_net_cagr": 0.07398972819851402,
+      "pit_net_sharpe": 0.24706940347555426,
+      "pit_net_max_drawdown": -0.1413710251074798,
+      "survivorship_inflation_cagr": 0.05318054744005929,
+      "fee_drag_cagr": 0.026289554325763742,
+      "exposure": 0.5884553101761181,
+      "turnover_per_year": 12.0588996417285,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.05003494554907295
+    },
+    {
+      "strategy": "Price above SMA 200",
+      "family": "Trend filter",
+      "survivor_gross_cagr": 0.1404302150501524,
+      "survivor_gross_sharpe": 0.8663572700902066,
+      "pit_gross_cagr": 0.09314092802908869,
+      "pit_gross_sharpe": 0.4422931580189703,
+      "pit_net_cagr": 0.07494745476298803,
+      "pit_net_sharpe": 0.24885721355114407,
+      "pit_net_max_drawdown": -0.14558246315655365,
+      "survivorship_inflation_cagr": 0.04728928702106372,
+      "fee_drag_cagr": 0.018193473266100657,
+      "exposure": 0.6234708808896696,
+      "turnover_per_year": 8.362972356147061,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.053066600172779754
+    }
+  ],
+  "families": [
+    {
+      "strategy": "RSI(14) 20/80",
+      "family": "RSI",
+      "survivor_gross_cagr": 0.10908225741010225,
+      "survivor_gross_sharpe": 0.6736168919992647,
+      "pit_gross_cagr": 0.09528721926776496,
+      "pit_gross_sharpe": 0.4946296134863452,
+      "pit_net_cagr": 0.09452632012999085,
+      "pit_net_sharpe": 0.48601373733547465,
+      "pit_net_max_drawdown": -0.2482468413110459,
+      "survivorship_inflation_cagr": 0.01379503814233729,
+      "fee_drag_cagr": 0.000760899137774107,
+      "exposure": 0.2897618994019345,
+      "turnover_per_year": 0.3290886530537003,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": true,
+      "pit_net_cagr_no_cash_interest": 0.05251733069329134
+    },
+    {
+      "strategy": "EMA 12/26",
+      "family": "EMA crossover",
+      "survivor_gross_cagr": 0.15953624977819514,
+      "survivor_gross_sharpe": 1.1436984486114288,
+      "pit_gross_cagr": 0.1081801014965158,
+      "pit_gross_sharpe": 0.6363202201002119,
+      "pit_net_cagr": 0.09001437436596826,
+      "pit_net_sharpe": 0.43213223785319177,
+      "pit_net_max_drawdown": -0.12672956016865278,
+      "survivorship_inflation_cagr": 0.05135614828167934,
+      "fee_drag_cagr": 0.018165727130547538,
+      "exposure": 0.5664834200040524,
+      "turnover_per_year": 8.20401492666303,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.06446116489105913
+    },
+    {
+      "strategy": "SMA 100/250",
+      "family": "Golden cross",
+      "survivor_gross_cagr": 0.14229517384864954,
+      "survivor_gross_sharpe": 0.7751057740235645,
+      "pit_gross_cagr": 0.09641128445622904,
+      "pit_gross_sharpe": 0.42646255457340015,
+      "pit_net_cagr": 0.09398805462403859,
+      "pit_net_sharpe": 0.40431531096899265,
+      "pit_net_max_drawdown": -0.1870061456847758,
+      "survivorship_inflation_cagr": 0.045883889392420496,
+      "fee_drag_cagr": 0.0024232298321904544,
+      "exposure": 0.6398605764540798,
+      "turnover_per_year": 1.0944378645605406,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.07274536981289503
+    },
+    {
+      "strategy": "Supertrend(7,3)",
+      "family": "Supertrend",
+      "survivor_gross_cagr": 0.14199349132173533,
+      "survivor_gross_sharpe": 1.0047132567055215,
+      "pit_gross_cagr": 0.09631072372904503,
+      "pit_gross_sharpe": 0.5229139311793547,
+      "pit_net_cagr": 0.08191130287129833,
+      "pit_net_sharpe": 0.3522107046537315,
+      "pit_net_max_drawdown": -0.11901059931953029,
+      "survivorship_inflation_cagr": 0.0456827675926903,
+      "fee_drag_cagr": 0.014399420857746703,
+      "exposure": 0.5470013432085427,
+      "turnover_per_year": 6.557272383012478,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.055382551145262804
+    },
+    {
+      "strategy": "Price above SMA 50",
+      "family": "Trend filter",
+      "survivor_gross_cagr": 0.16467795442265598,
+      "survivor_gross_sharpe": 1.2159085713991802,
+      "pit_gross_cagr": 0.112668041953919,
+      "pit_gross_sharpe": 0.6969697227507282,
+      "pit_net_cagr": 0.07536464706631585,
+      "pit_net_sharpe": 0.26848205014636967,
+      "pit_net_max_drawdown": -0.13975918590621939,
+      "survivorship_inflation_cagr": 0.052009912468736985,
+      "fee_drag_cagr": 0.03730339488760315,
+      "exposure": 0.565019397732304,
+      "turnover_per_year": 17.00618049818272,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.050040988817648735
+    },
+    {
+      "strategy": "52-week high breakout",
+      "family": "Breakout",
+      "survivor_gross_cagr": 0.10396996910927414,
+      "survivor_gross_sharpe": 0.7133468883948622,
+      "pit_gross_cagr": 0.07234830498555778,
+      "pit_gross_sharpe": 0.29982254806454484,
+      "pit_net_cagr": 0.0692794026519743,
+      "pit_net_sharpe": 0.2491909987127582,
+      "pit_net_max_drawdown": -0.09742129859548965,
+      "survivorship_inflation_cagr": 0.031621664123716364,
+      "fee_drag_cagr": 0.0030689023335834786,
+      "exposure": 0.34711315218777905,
+      "turnover_per_year": 1.4321759994147496,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.031921288648671275
+    },
+    {
+      "strategy": "MACD(12,26,9)",
+      "family": "MACD",
+      "survivor_gross_cagr": 0.1366176419941849,
+      "survivor_gross_sharpe": 0.9640367589336207,
+      "pit_gross_cagr": 0.1024786496568133,
+      "pit_gross_sharpe": 0.5710150593941768,
+      "pit_net_cagr": 0.060062783796938524,
+      "pit_net_sharpe": 0.08817920019969885,
+      "pit_net_max_drawdown": -0.11244432657810077,
+      "survivorship_inflation_cagr": 0.03413899233737161,
+      "fee_drag_cagr": 0.04241586585987478,
+      "exposure": 0.4996596204497874,
+      "turnover_per_year": 19.586250387019525,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.03154408004283216
+    },
+    {
+      "strategy": "Bollinger(20,2.5)",
+      "family": "Bollinger",
+      "survivor_gross_cagr": 0.060045759177354885,
+      "survivor_gross_sharpe": 0.09045118400413696,
+      "pit_gross_cagr": 0.05952065939744111,
+      "pit_gross_sharpe": 0.08317505727102374,
+      "pit_net_cagr": 0.050303875567304646,
+      "pit_net_sharpe": -0.039742727559498044,
+      "pit_net_max_drawdown": -0.26265786913197176,
+      "survivorship_inflation_cagr": 0.0005250997799137735,
+      "fee_drag_cagr": 0.009216783830136466,
+      "exposure": 0.13681411944800884,
+      "turnover_per_year": 4.377714336002675,
+      "beats_buy_hold_cagr": false,
+      "beats_buy_hold_sharpe": false,
+      "pit_net_cagr_no_cash_interest": 0.002065584641647078
+    }
+  ],
+  "naive_choice": "Price above SMA 50",
+  "deflated_sharpe": {
+    "dsr": 0.5750738162293696,
+    "sr_star_annual": 0.42404157262145775,
+    "n_trials": 28,
+    "selected_sharpe_annual": 0.48601373733547465,
+    "dsr_if_independent": 0.32437018791999916,
+    "sr_star_if_independent_annual": 0.6351320641987293,
+    "selected": "RSI(14) 20/80"
+  },
+  "pbo": {
+    "pbo": 0.24206349206349206,
+    "n_combinations": 252,
+    "degradation_slope": -0.7889844350803484
+  },
+  "walk_forward": {
+    "cagr": 0.04626579795885921,
+    "sharpe": -0.022388945374234692,
+    "vol": 0.09627948266483502,
+    "max_drawdown": -0.28690520100997474,
+    "period": [
+      "2019-04-23",
+      "2026-10-23"
+    ],
+    "sharpe_ci_95": [
+      -0.7318905520773277,
+      0.9291156953663122
+    ],
+    "folds": [
+      {
+        "train": "2016-04-01 to 2019-04-22",
+        "test": "2019-04-23 to 2020-05-06",
+        "chosen": "RSI(14) 30/50",
+        "train_sharpe": 0.7558163158941604,
+        "test_sharpe": -0.462480449307217
+      },
+      {
+        "train": "2017-04-10 to 2020-05-06",
+        "test": "2020-05-07 to 2021-05-10",
+        "chosen": "RSI(14) 30/50",
+        "train_sharpe": -0.09797451668616074,
+        "test_sharpe": 1.329483898575808
+      },
+      {
+        "train": "2018-04-16 to 2021-05-10",
+        "test": "2021-05-11 to 2022-05-17",
+        "chosen": "EMA 9/21",
+        "train_sharpe": 0.8849122610018054,
+        "test_sharpe": 0.08861374626265713
+      },
+      {
+        "train": "2019-04-23 to 2022-05-17",
+        "test": "2022-05-18 to 2023-05-23",
+        "chosen": "EMA 9/21",
+        "train_sharpe": 0.9982878679859505,
+        "test_sharpe": 0.6511304825740661
+      },
+      {
+        "train": "2020-05-07 to 2023-05-23",
+        "test": "2023-05-24 to 2024-05-28",
+        "chosen": "RSI(14) 20/80",
+        "train_sharpe": 1.9726033093147568,
+        "test_sharpe": 1.7345143605240747
+      },
+      {
+        "train": "2021-05-11 to 2024-05-28",
+        "test": "2024-05-29 to 2025-06-03",
+        "chosen": "RSI(14) 20/80",
+        "train_sharpe": 1.1545948394818437,
+        "test_sharpe": 0.5360861005465681
+      },
+      {
+        "train": "2022-05-18 to 2025-06-03",
+        "test": "2025-06-04 to 2026-06-10",
+        "chosen": "RSI(14) 20/80",
+        "train_sharpe": 0.9648024687925889,
+        "test_sharpe": -0.11908628295566093
+      },
+      {
+        "train": "2023-05-24 to 2026-06-10",
+        "test": "2026-06-11 to 2026-10-23",
+        "chosen": "SMA 100/250",
+        "train_sharpe": 0.5850623631144577,
+        "test_sharpe": -2.338690824242334
+      }
+    ],
+    "buy_hold_same_period": {
+      "cagr": 0.12230469223070695,
+      "sharpe": 0.45526158709261116,
+      "vol": 0.17613955800816303,
+      "max_drawdown": -0.39802160564821554
+    },
+    "n_losing_years": 3
+  },
+  "index_changes": {
+    "horizon_days": 252,
+    "events": [
+      {
+        "date": "2017-03-31",
+        "symbol": "BHEL",
+        "side": "removed",
+        "return_1y": -0.20109439124487016,
+        "return_prior_1y": 0.40938303341902316
+      },
+      {
+        "date": "2017-03-31",
+        "symbol": "IDEA",
+        "side": "removed",
+        "return_1y": -0.13900057438253866,
+        "return_prior_1y": -0.1469867711905929
+      },
+      {
+        "date": "2017-03-31",
+        "symbol": "IBULHSGFIN",
+        "side": "added",
+        "return_1y": 0.3611952352109833,
+        "return_prior_1y": 0.5354568704952338
+      },
+      {
+        "date": "2017-03-31",
+        "symbol": "IOC",
+        "side": "added",
+        "return_1y": -0.0752388535031846,
+        "return_prior_1y": 0.913175932977913
+      },
+      {
+        "date": "2017-05-26",
+        "symbol": "GRASIM",
+        "side": "removed",
+        "return_1y": 0.16002975200646707,
+        "return_prior_1y": 0.2902580410311639
+      },
+      {
+        "date": "2017-05-26",
+        "symbol": "VEDL",
+        "side": "added",
+        "return_1y": 0.07953568357695606,
+        "return_prior_1y": 1.4497103738809898
+      },
+      {
+        "date": "2017-09-29",
+        "symbol": "ACC",
+        "side": "removed",
+        "return_1y": -0.10161922410912294,
+        "return_prior_1y": 0.01784168212739634
+      },
+      {
+        "date": "2017-09-29",
+        "symbol": "BANKBARODA",
+        "side": "removed",
+        "return_1y": -0.28473475279682436,
+        "return_prior_1y": -0.18090452261306533
+      },
+      {
+        "date": "2017-09-29",
+        "symbol": "TATAPOWER",
+        "side": "removed",
+        "return_1y": -0.18640776699029127,
+        "return_prior_1y": 0.02182539682539697
+      },
+      {
+        "date": "2017-09-29",
+        "symbol": "TATAMTRDVR",
+        "side": "removed",
+        "return_1y": -0.4698441382426022,
+        "return_prior_1y": -0.36910360552942856
+      },
+      {
+        "date": "2017-09-29",
+        "symbol": "BAJFINANCE",
+        "side": "added",
+        "return_1y": 0.09766684753119903,
+        "return_prior_1y": 0.6360408344429649
+      },
+      {
+        "date": "2017-09-29",
+        "symbol": "HINDPETRO",
+        "side": "added",
+        "return_1y": -0.6032804614275414,
+        "return_prior_1y": 0.49179887066415695
+      },
+      {
+        "date": "2017-09-29",
+        "symbol": "UPL",
+        "side": "added",
+        "return_1y": -0.22131949882537194,
+        "return_prior_1y": 0.10658578856152512
+      },
+      {
+        "date": "2018-04-02",
+        "symbol": "AMBUJACEM",
+        "side": "removed",
+        "return_1y": -0.04443013522215067,
+        "return_prior_1y": 0.0012894906511926596
+      },
+      {
+        "date": "2018-04-02",
+        "symbol": "AUROPHARMA",
+        "side": "removed",
+        "return_1y": 0.4060231244958321,
+        "return_prior_1y": -0.18775480489225382
+      },
+      {
+        "date": "2018-04-02",
+        "symbol": "BOSCHLTD",
+        "side": "removed",
+        "return_1y": -0.01028164206565263,
+        "return_prior_1y": -0.2160215297055983
+      },
+      {
+        "date": "2018-04-02",
+        "symbol": "BAJAJFINSV",
+        "side": "added",
+        "return_1y": 0.41516001160204974,
+        "return_prior_1y": 0.24659515487525607
+      },
+      {
+        "date": "2018-04-02",
+        "symbol": "GRASIM",
+        "side": "added",
+        "return_1y": -0.20553811019126467,
+        "return_prior_1y": 0.17628820572115522
+      },
+      {
+        "date": "2018-04-02",
+        "symbol": "TITAN",
+        "side": "added",
+        "return_1y": 0.17382999044890157,
+        "return_prior_1y": 1.084734513274336
+      },
+      {
+        "date": "2018-09-28",
+        "symbol": "LUPIN",
+        "side": "removed",
+        "return_1y": -0.22915155910079765,
+        "return_prior_1y": -0.13009510869565222
+      },
+      {
+        "date": "2018-09-28",
+        "symbol": "JSWSTEEL",
+        "side": "added",
+        "return_1y": -0.46602548088933304,
+        "return_prior_1y": 0.5728880157170924
+      },
+      {
+        "date": "2019-03-29",
+        "symbol": "HINDPETRO",
+        "side": "removed",
+        "return_1y": -0.24607762180016524,
+        "return_prior_1y": -0.22882615156017827
+      },
+      {
+        "date": "2019-03-29",
+        "symbol": "BRITANNIA",
+        "side": "added",
+        "return_1y": -0.12607579402883862,
+        "return_prior_1y": 0.28104832037067706
+      },
+      {
+        "date": "2019-09-27",
+        "symbol": "IBULHSGFIN",
+        "side": "removed",
+        "return_1y": -0.6310574018126889,
+        "return_prior_1y": -0.6628229158177817
+      },
+      {
+        "date": "2019-09-27",
+        "symbol": "NESTLEIND",
+        "side": "added",
+        "return_1y": 0.15063872541983625,
+        "return_prior_1y": 0.34823415578132577
+      },
+      {
+        "date": "2020-03-19",
+        "symbol": "YESBANK",
+        "side": "removed",
+        "return_1y": -0.7535153019023987,
+        "return_prior_1y": -0.7430939226519337
+      },
+      {
+        "date": "2020-03-19",
+        "symbol": "SHREECEM",
+        "side": "added",
+        "return_1y": 0.4674133601465744,
+        "return_prior_1y": 0.10413924528733798
+      },
+      {
+        "date": "2020-07-31",
+        "symbol": "VEDL",
+        "side": "removed",
+        "return_1y": 1.804328223624887,
+        "return_prior_1y": -0.31984053971174486
+      },
+      {
+        "date": "2020-07-31",
+        "symbol": "HDFCLIFE",
+        "side": "added",
+        "return_1y": 0.06329711856400566,
+        "return_prior_1y": 0.2612451593684837
+      },
+      {
+        "date": "2020-09-25",
+        "symbol": "ZEEL",
+        "side": "removed",
+        "return_1y": 0.5542421854478594,
+        "return_prior_1y": -0.43246869409660105
+      },
+      {
+        "date": "2020-09-25",
+        "symbol": "INFRATEL",
+        "side": "removed",
+        "return_1y": 0.8663512714370196,
+        "return_prior_1y": -0.3329388560157791
+      },
+      {
+        "date": "2020-09-25",
+        "symbol": "SBILIFE",
+        "side": "added",
+        "return_1y": 0.5030457483838886,
+        "return_prior_1y": 0.00180584096145453
+      },
+      {
+        "date": "2020-09-25",
+        "symbol": "DIVISLAB",
+        "side": "added",
+        "return_1y": 0.5998609478720061,
+        "return_prior_1y": 0.8689168703400054
+      },
+      {
+        "date": "2021-03-31",
+        "symbol": "GAIL",
+        "side": "removed",
+        "return_1y": 0.2141643059490086,
+        "return_prior_1y": 0.732090284592738
+      },
+      {
+        "date": "2021-03-31",
+        "symbol": "TATACONSUM",
+        "side": "added",
+        "return_1y": 0.2826363491811099,
+        "return_prior_1y": 1.5251957438265404
+      },
+      {
+        "date": "2022-03-31",
+        "symbol": "IOC",
+        "side": "removed",
+        "return_1y": -0.0057581573896353655,
+        "return_prior_1y": 0.21162790697674438
+      },
+      {
+        "date": "2022-03-31",
+        "symbol": "APOLLOHOSP",
+        "side": "added",
+        "return_1y": -0.08946216520759309,
+        "return_prior_1y": 0.5660643081360821
+      },
+      {
+        "date": "2022-09-30",
+        "symbol": "SHREECEM",
+        "side": "removed",
+        "return_1y": 0.2114055258948515,
+        "return_prior_1y": -0.2885165904894007
+      },
+      {
+        "date": "2022-09-30",
+        "symbol": "ADANIENT",
+        "side": "added",
+        "return_1y": -0.28599417984844555,
+        "return_prior_1y": 1.3540543290263507
+      },
+      {
+        "date": "2023-07-13",
+        "symbol": "LTIM",
+        "side": "added",
+        "return_1y": 0.1953199617956065,
+        "return_prior_1y": 0.21648859589300606
+      },
+      {
+        "date": "2024-03-28",
+        "symbol": "UPL",
+        "side": "removed",
+        "return_1y": 0.4367727771679475,
+        "return_prior_1y": -0.3567746946268445
+      },
+      {
+        "date": "2024-03-28",
+        "symbol": "SHRIRAMFIN",
+        "side": "added",
+        "return_1y": 0.33975903614457836,
+        "return_prior_1y": 0.8930979769932568
+      },
+      {
+        "date": "2024-09-30",
+        "symbol": "DIVISLAB",
+        "side": "removed",
+        "return_1y": 0.07477234833910495,
+        "return_prior_1y": 0.4730975290481909
+      },
+      {
+        "date": "2024-09-30",
+        "symbol": "LTIM",
+        "side": "removed",
+        "return_1y": -0.16559378106614953,
+        "return_prior_1y": 0.13055734684477205
+      },
+      {
+        "date": "2024-09-30",
+        "symbol": "BEL",
+        "side": "added",
+        "return_1y": 0.4062020787186915,
+        "return_prior_1y": 1.1569276001470046
+      },
+      {
+        "date": "2024-09-30",
+        "symbol": "TRENT",
+        "side": "added",
+        "return_1y": -0.38525979186014225,
+        "return_prior_1y": 2.7919404610637137
+      },
+      {
+        "date": "2025-03-28",
+        "symbol": "BPCL",
+        "side": "removed",
+        "return_1y": 0.005035137288995184,
+        "return_prior_1y": -0.06070091867982297
+      },
+      {
+        "date": "2025-03-28",
+        "symbol": "BRITANNIA",
+        "side": "removed",
+        "return_1y": 0.14475749814095673,
+        "return_prior_1y": 0.007177481432167676
+      },
+      {
+        "date": "2025-03-28",
+        "symbol": "JIOFIN",
+        "side": "added",
+        "return_1y": 0.0422978120294093,
+        "return_prior_1y": -0.333392382639504
+      },
+      {
+        "date": "2025-03-28",
+        "symbol": "ZOMATO",
+        "side": "added",
+        "return_1y": 0.1245394609268955,
+        "return_prior_1y": 0.21591511936339525
+      },
+      {
+        "date": "2025-09-30",
+        "symbol": "HEROMOTOCO",
+        "side": "removed",
+        "return_1y": -0.05593811904537305,
+        "return_prior_1y": -0.13479588005811016
+      },
+      {
+        "date": "2025-09-30",
+        "symbol": "INDUSINDBK",
+        "side": "removed",
+        "return_1y": 0.20942770251589726,
+        "return_prior_1y": -0.5005178485120486
+      },
+      {
+        "date": "2025-09-30",
+        "symbol": "INDIGO",
+        "side": "added",
+        "return_1y": -0.12563518486069736,
+        "return_prior_1y": 0.18228335853825262
+      },
+      {
+        "date": "2025-09-30",
+        "symbol": "MAXHEALTH",
+        "side": "added",
+        "return_1y": -0.1834532374100719,
+        "return_prior_1y": 0.07919254658385078
+      }
+    ],
+    "removed": {
+      "n": 27,
+      "mean": 0.05788167722731724,
+      "median": -0.01028164206565263,
+      "share_positive": 0.4444444444444444,
+      "n_prior": 28,
+      "prior_median": -0.1639456469018291,
+      "prior_share_positive": 0.35714285714285715
+    },
+    "added": {
+      "n": 27,
+      "mean": 0.05685613368519287,
+      "median": 0.07953568357695606,
+      "share_positive": 0.5925925925925926,
+      "n_prior": 28,
+      "prior_median": 0.4879456277075539,
+      "prior_share_positive": 0.9642857142857143
+    }
+  },
+  "yearly": {
+    "2016": {
+      "point_in_time": 0.09416839124462517,
+      "survivor": 0.11672581172075458
+    },
+    "2017": {
+      "point_in_time": 0.25849327161211444,
+      "survivor": 0.4068821248735064
+    },
+    "2018": {
+      "point_in_time": -0.05790109041171898,
+      "survivor": -0.011039258394173745
+    },
+    "2019": {
+      "point_in_time": 0.04105127038569689,
+      "survivor": 0.1502872905461805
+    },
+    "2020": {
+      "point_in_time": 0.19293549897846884,
+      "survivor": 0.27218011028348754
+    },
+    "2021": {
+      "point_in_time": 0.32476181849630215,
+      "survivor": 0.47007462860736293
+    },
+    "2022": {
+      "point_in_time": 0.05948393538963059,
+      "survivor": 0.0887458678550106
+    },
+    "2023": {
+      "point_in_time": 0.29289164889690555,
+      "survivor": 0.38409958889809426
+    },
+    "2024": {
+      "point_in_time": 0.09543732697157181,
+      "survivor": 0.20398325075651136
+    },
+    "2025": {
+      "point_in_time": 0.12697317459212343,
+      "survivor": 0.13415463805725647
+    },
+    "2026": {
+      "point_in_time": -0.09209586296765393,
+      "survivor": -0.07878844621755066
+    }
+  }
+}

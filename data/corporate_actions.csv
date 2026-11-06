@@ -1,0 +1,8 @@
+symbol,ex_date,type,factor,derivation,source
+ADANIENT,2015-06-03,demerger,0.17229,"close 109.75 / previous close 637.00 (no price-discovery session in 2015, so this also removes that day's market move of -1.2%)",https://www.business-standard.com/amp/article/pti-stories/adani-enterprises-shares-fall-on-demerger-115060300960_1.html
+GRASIM,2017-07-19,demerger (Aditya Birla Capital),0.81821,"price-discovery open 1070.05 / previous close 1307.80",https://www.business-standard.com/amp/article/markets/grasim-industries-trades-ex-date-for-spin-off-117071900238_1.html
+BHARTIARTL,2019-04-23,rights issue (19:67 at Rs 220),0.91817,"theoretical ex-rights price (67 x 349.40 + 19 x 220) / 86 = 320.81, divided by previous close 349.40",https://www.business-standard.com/amp/article/markets/bharti-airtel-trades-firm-as-stock-goes-ex-date-for-rights-issue-119042300194_1.html
+RELIANCE,2023-07-20,demerger (Jio Financial Services),0.90788,"price-discovery open 1290.00 / previous close 1420.90 (bonus-adjusted; Rs 2580 / Rs 2841.80 before the 2024 1:1 bonus)",https://www.business-standard.com/
+ITC,2025-01-06,demerger (ITC Hotels),0.94601,"price-discovery open 455.60 / previous close 481.60",https://www.business-standard.com/
+TATAMOTORS,2025-10-14,demerger (commercial vehicles; renamed TMPV),0.60537,"price-discovery open 400.00 / previous close 660.75",https://www.business-standard.com/
+HINDUNILVR,2025-12-05,demerger (Kwality Wall's ice cream),0.98367,"price-discovery open 2422.00 / previous close 2462.20",https://www.angelone.in/news/stocks/hul-demerger-record-date-today-special-pre-open-session-to-be-held-on-nse-and-bse

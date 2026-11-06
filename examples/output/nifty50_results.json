@@ -1,0 +1,306 @@
+{
+  "dataset": "NIFTY 50",
+  "period": [
+    "2008-09-18",
+    "2026-04-13"
+  ],
+  "n_strategies": 71,
+  "cost_model": {
+    "model": "IndianEquityDeliveryCosts",
+    "buy_rate_pct": 0.1687,
+    "sell_rate_pct": 0.1537,
+    "round_trip_pct": 0.3225,
+    "slippage_assumption_pct": 0.05,
+    "capital_inr": 1000000
+  },
+  "headline": "Best backtest Sharpe 0.88 -> honest out-of-sample Sharpe 0.62",
+  "naive_choice": "MOM(40)",
+  "naive": {
+    "sharpe": 0.8830823582916819,
+    "cagr": 0.10505897217373716,
+    "vol": 0.12515605180688194,
+    "max_drawdown": -0.2437040271401455,
+    "days": 4304,
+    "trades": 260
+  },
+  "after_costs": {
+    "sharpe": 0.6864712546288836,
+    "cagr": 0.07890099192773192,
+    "vol": 0.12507531169514016,
+    "max_drawdown": -0.26897024282035753,
+    "days": 4304,
+    "total_cost_paid_pct_of_capital": 42.121976
+  },
+  "benchmark_buy_and_hold": {
+    "sharpe": 0.6313574568650011,
+    "cagr": 0.10624513051975915,
+    "vol": 0.19452920013998745,
+    "max_drawdown": -0.4054060420469938,
+    "days": 4304
+  },
+  "deflated_sharpe": {
+    "dsr": 0.9760642724787106,
+    "sr_star_annual": 0.22806060564871755,
+    "n_trials": 69,
+    "selected_sharpe_annual": 0.6864712546288836,
+    "dsr_if_independent": 0.6768951506244951,
+    "sr_star_if_independent_annual": 0.5801152867191169
+  },
+  "pbo": {
+    "pbo": 0.42857142857142855,
+    "n_combinations": 252,
+    "n_splits": 10,
+    "degradation_slope": -0.7597757434203056
+  },
+  "walk_forward": {
+    "sharpe": 0.6156760188938789,
+    "cagr": 0.06113463603131497,
+    "vol": 0.1086833570363574,
+    "max_drawdown": -0.20702845510720402,
+    "days": 3528,
+    "trades": 74,
+    "buy_hold_sharpe_same_period": 0.7620423647288467,
+    "buy_hold_cagr_same_period": 0.11331715794745456,
+    "sharpe_ci_95": [
+      0.08936371393547637,
+      1.149965727971182
+    ],
+    "prob_sharpe_negative": 0.01,
+    "folds": [
+      {
+        "train_start": "2008-09-18",
+        "train_end": "2011-10-20",
+        "test_start": "2011-10-21",
+        "test_end": "2012-11-07",
+        "chosen": "SMA(60,100)",
+        "train_sharpe": 1.0795639216629092,
+        "test_sharpe": -0.09853232507280896
+      },
+      {
+        "train_start": "2009-10-08",
+        "train_end": "2012-11-07",
+        "test_start": "2012-11-08",
+        "test_end": "2013-11-19",
+        "chosen": "SMA(50,175)",
+        "train_sharpe": 0.489125599372245,
+        "test_sharpe": -0.12750926779001018
+      },
+      {
+        "train_start": "2010-10-14",
+        "train_end": "2013-11-19",
+        "test_start": "2013-11-20",
+        "test_end": "2014-12-05",
+        "chosen": "SMA(60,200)",
+        "train_sharpe": -0.07974557767952056,
+        "test_sharpe": 2.5313386765769037
+      },
+      {
+        "train_start": "2011-10-21",
+        "train_end": "2014-12-05",
+        "test_start": "2014-12-08",
+        "test_end": "2015-12-17",
+        "chosen": "MOM(20)",
+        "train_sharpe": 1.1293745775991628,
+        "test_sharpe": -1.3025378477287741
+      },
+      {
+        "train_start": "2012-11-08",
+        "train_end": "2015-12-17",
+        "test_start": "2015-12-18",
+        "test_end": "2016-12-29",
+        "chosen": "SMA(60,200)",
+        "train_sharpe": 0.8257319774206995,
+        "test_sharpe": -0.09223863780252053
+      },
+      {
+        "train_start": "2013-11-20",
+        "train_end": "2016-12-29",
+        "test_start": "2016-12-30",
+        "test_end": "2018-01-04",
+        "chosen": "SMA(60,125)",
+        "train_sharpe": 1.0797149504210428,
+        "test_sharpe": 2.017021196703833
+      },
+      {
+        "train_start": "2014-12-08",
+        "train_end": "2018-01-04",
+        "test_start": "2018-01-05",
+        "test_end": "2019-01-15",
+        "chosen": "SMA(20,75)",
+        "train_sharpe": 0.7946380765473786,
+        "test_sharpe": -0.41329374980573025
+      },
+      {
+        "train_start": "2015-12-18",
+        "train_end": "2019-01-15",
+        "test_start": "2019-01-16",
+        "test_end": "2020-01-29",
+        "chosen": "SMA(10,50)",
+        "train_sharpe": 1.3862728780940248,
+        "test_sharpe": 0.2626398479140646
+      },
+      {
+        "train_start": "2016-12-30",
+        "train_end": "2020-01-29",
+        "test_start": "2020-01-30",
+        "test_end": "2021-02-03",
+        "chosen": "SMA(10,75)",
+        "train_sharpe": 1.258671653612664,
+        "test_sharpe": 2.428590077389157
+      },
+      {
+        "train_start": "2018-01-05",
+        "train_end": "2021-02-03",
+        "test_start": "2021-02-04",
+        "test_end": "2022-02-09",
+        "chosen": "SMA(20,50)",
+        "train_sharpe": 1.7533527112159697,
+        "test_sharpe": 0.9318403927459848
+      },
+      {
+        "train_start": "2019-01-16",
+        "train_end": "2022-02-09",
+        "test_start": "2022-02-10",
+        "test_end": "2023-02-14",
+        "chosen": "SMA(20,50)",
+        "train_sharpe": 1.8567811445554305,
+        "test_sharpe": -0.752333796154384
+      },
+      {
+        "train_start": "2020-01-30",
+        "train_end": "2023-02-14",
+        "test_start": "2023-02-15",
+        "test_end": "2024-02-23",
+        "chosen": "SMA(5,50)",
+        "train_sharpe": 1.422169245338799,
+        "test_sharpe": 1.887132497941693
+      },
+      {
+        "train_start": "2021-02-04",
+        "train_end": "2024-02-23",
+        "test_start": "2024-02-26",
+        "test_end": "2025-03-03",
+        "chosen": "SMA(60,100)",
+        "train_sharpe": 1.211187582816133,
+        "test_sharpe": 0.8808612366679651
+      },
+      {
+        "train_start": "2022-02-10",
+        "train_end": "2025-03-03",
+        "test_start": "2025-03-04",
+        "test_end": "2026-03-11",
+        "chosen": "SMA(10,75)",
+        "train_sharpe": 1.1446650241925442,
+        "test_sharpe": -0.5718364801190561
+      }
+    ]
+  },
+  "lookahead": {
+    "quarantined": {
+      "LEAKY_PEEK": {
+        "fake_sharpe": 8.835539312234578,
+        "fake_cagr": 2.012082965558168
+      },
+      "LEAKY_ZSCORE(50)": {
+        "fake_sharpe": 0.06720841329045112,
+        "fake_cagr": -0.002774820947374912
+      }
+    },
+    "truncation_failures": [
+      {
+        "strategy": "LEAKY_PEEK",
+        "passed": false,
+        "n_checks": 15,
+        "n_mismatches": 6,
+        "first_mismatch": "2007-10-01",
+        "examples": [
+          {
+            "cut_date": "2007-10-01",
+            "date": "2007-10-01",
+            "signal_with_future": 1.0,
+            "signal_without_future": 0.0
+          },
+          {
+            "cut_date": "2009-01-29",
+            "date": "2009-01-29",
+            "signal_with_future": 1.0,
+            "signal_without_future": 0.0
+          },
+          {
+            "cut_date": "2010-06-01",
+            "date": "2010-06-01",
+            "signal_with_future": 1.0,
+            "signal_without_future": 0.0
+          }
+        ]
+      },
+      {
+        "strategy": "LEAKY_ZSCORE(50)",
+        "passed": false,
+        "n_checks": 15,
+        "n_mismatches": 440,
+        "first_mismatch": "2007-11-27",
+        "examples": [
+          {
+            "cut_date": "2007-12-05",
+            "date": "2007-11-27",
+            "signal_with_future": 0.0,
+            "signal_without_future": 1.0
+          },
+          {
+            "cut_date": "2009-04-02",
+            "date": "2007-12-18",
+            "signal_with_future": 1.0,
+            "signal_without_future": 0.0
+          },
+          {
+            "cut_date": "2010-07-26",
+            "date": "2007-12-18",
+            "signal_with_future": 1.0,
+            "signal_without_future": 0.0
+          }
+        ]
+      }
+    ],
+    "n_tested": 71,
+    "delay": {
+      "strategy": "MOM(40)",
+      "sharpe_lag1": 0.8830823582916819,
+      "sharpe_lag2": 0.6292588338838345,
+      "retained": 0.7125709487630716,
+      "suspicious": false
+    }
+  },
+  "checks": [
+    {
+      "name": "Lookahead bias",
+      "status": "FAIL",
+      "detail": "2 strategy(ies) changed past signals when future data was added and were quarantined (LEAKY_PEEK showed a fake Sharpe of 8.84; LEAKY_ZSCORE(50) showed a fake Sharpe of 0.07). All other results below use only the 69 honest strategies."
+    },
+    {
+      "name": "Transaction costs",
+      "status": "PASS",
+      "detail": "Charges move Sharpe from 0.88 to 0.69 (22% lower); total charges paid = 42.1% of capital."
+    },
+    {
+      "name": "Selection luck (Deflated Sharpe)",
+      "status": "PASS",
+      "detail": "Best of 69 tries has Sharpe 0.69; luck alone would produce about 0.23. Probability of real skill = 98% (need 95%). Sensitivity: if all 69 tries were fully independent, the luck threshold would be 0.58 and the probability 68%; near-duplicate strategies make that bound too strict."
+    },
+    {
+      "name": "Backtest overfitting (PBO)",
+      "status": "WARN",
+      "detail": "The in-sample winner finished in the bottom half out-of-sample in 43% of 252 train/test splits."
+    },
+    {
+      "name": "Out-of-sample performance (walk-forward)",
+      "status": "PASS",
+      "detail": "Walk-forward Sharpe 0.62 (95% CI 0.09 to 1.15). A CI that stays above 0 means the result is unlikely to be pure noise."
+    },
+    {
+      "name": "Beats doing nothing (buy-and-hold)",
+      "status": "FAIL",
+      "detail": "Out of sample the strategy made 6.1%/yr (Sharpe 0.62); simply holding the index made 11.3%/yr (Sharpe 0.76) over the same years. Max drawdown -21% vs -38%."
+    }
+  ]
+}

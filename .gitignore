@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+# reports you generate locally (the committed example lives in examples/output/)
+/report.html
+/results.json
+/landscape.html
+/survivorship.html
+/survivorship.json
+
+# macOS
+.DS_Store

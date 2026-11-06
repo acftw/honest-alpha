@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check src tests
+      - name: Test
+        run: pytest -v
+      - name: Audit NIFTY 50
+        run: honest-alpha audit --csv data/nifty50.csv --name "NIFTY 50" --with-leaks --out report.html --json results.json
+      - name: Survivorship study
+        run: honest-alpha survivorship --out survivorship.html --json survivorship.json
+      - uses: actions/upload-artifact@v4
+        if: matrix.python-version == '3.14'
+        with:
+          name: nifty50-report
+          path: |
+            report.html
+            results.json
+            survivorship.html
+            survivorship.json
