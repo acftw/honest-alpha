@@ -14,10 +14,10 @@ a rebuild of which stocks were really in the index on every day since 2016, used
 measure how much the usual "today's 50 stocks" shortcut inflates 28 popular retail
 strategy settings.
 
-**Open the reports in your browser:**
-[Survivorship study](https://acftw.github.io/honest-alpha/examples/output/survivorship_study.html) ·
-[3D strategy landscape](https://acftw.github.io/honest-alpha/examples/output/nifty50_landscape.html) ·
-[Backtest audit report](https://acftw.github.io/honest-alpha/examples/output/nifty50_report.html)
+**Website: [honest-alpha.vercel.app](https://honest-alpha.vercel.app/)** ·
+[Survivorship study](https://honest-alpha.vercel.app/survivorship_study) ·
+[3D strategy landscape](https://honest-alpha.vercel.app/nifty50_landscape) ·
+[Backtest audit report](https://honest-alpha.vercel.app/nifty50_report)
 
 ```text
 $ honest-alpha audit --csv data/nifty50.csv --name "NIFTY 50" --with-leaks
