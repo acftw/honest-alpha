@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>honest-alpha</title>
+<meta name="description" content="A backtest auditor for Indian markets, with a point-in-time survivorship study of the NIFTY 50.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #fbfbfa;
+    --card: #ffffff;
+    --ink: #111418;
+    --ink2: #4d535c;
+    --ink3: #6b717a;
+    --line: #e4e5e2;
+    --accent: #2a78d6;
+    --warm: #eb6834;
+    --code: #f1f2ef;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.55 "IBM Plex Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  nav {
+    display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    padding: 22px 0; font: 500 12px/1 "IBM Plex Mono", monospace;
+    letter-spacing: .08em; text-transform: uppercase; color: var(--ink2);
+  }
+  nav .links { display: flex; gap: 20px; }
+  nav .links a { text-decoration: underline; text-underline-offset: 3px; }
+  header { padding: 40px 0 48px; border-bottom: 1px solid var(--line); }
+  h1 {
+    margin: 0; font: 800 clamp(52px, 11vw, 112px)/.95 Archivo, sans-serif;
+    letter-spacing: -.035em;
+  }
+  h1 span { color: var(--accent); }
+  .lede { max-width: 620px; margin: 22px 0 0; font-size: 19px; color: var(--ink2); }
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1px solid var(--line);
+  }
+  .stat { padding: 28px 20px 28px 0; }
+  .stat + .stat { padding-left: 20px; border-left: 1px solid var(--line); }
+  .stat b {
+    display: block; font: 700 34px/1.1 Archivo, sans-serif; letter-spacing: -.02em;
+    font-variant-numeric: tabular-nums;
+  }
+  .stat b.warm { color: var(--warm); }
+  .stat p { margin: 8px 0 0; font-size: 14px; color: var(--ink2); }
+  h2 {
+    margin: 56px 0 18px; font: 500 12px/1 "IBM Plex Mono", monospace;
+    letter-spacing: .08em; text-transform: uppercase; color: var(--ink3);
+  }
+  .reports { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; }
+  .report {
+    display: flex; flex-direction: column; padding: 24px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    text-decoration: none; transition: border-color .15s, transform .15s;
+  }
+  .report:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .report .tag {
+    font: 500 11px/1 "IBM Plex Mono", monospace; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  .report h3 { margin: 14px 0 8px; font: 700 22px/1.2 Archivo, sans-serif; letter-spacing: -.01em; }
+  .report p { margin: 0 0 20px; font-size: 15px; color: var(--ink2); flex: 1; }
+  .report .go { font: 500 13px/1 "IBM Plex Mono", monospace; color: var(--ink); }
+  .report.flagship { border-color: var(--ink); }
+  .checks { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+  .checks li { padding: 14px 0; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink2); }
+  .checks li strong { color: var(--ink); font-weight: 600; }
+  pre {
+    margin: 0; padding: 18px 20px; overflow-x: auto; background: var(--code);
+    border-radius: 8px; font: 14px/1.6 "IBM Plex Mono", monospace;
+  }
+  pre .c { color: var(--ink3); }
+  footer {
+    margin-top: 64px; padding: 24px 0 40px; border-top: 1px solid var(--line);
+    font-size: 14px; color: var(--ink3);
+  }
+  @media (max-width: 820px) {
+    .stats { grid-template-columns: 1fr 1fr; }
+    .stat:nth-child(3) { padding-left: 0; border-left: 0; }
+    .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .reports, .checks { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    .wrap { padding: 0 16px; }
+    nav .links { gap: 12px; }
+    .stat b { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <span>acftw / honest-alpha</span>
+    <span class="links">
+      <a href="https://github.com/acftw/honest-alpha">Code on GitHub</a>
+      <a href="https://github.com/acftw/honest-alpha/blob/main/GUIDE.md">Guide</a>
+    </span>
+  </nav>
+
+  <header>
+    <h1>honest<span>-alpha</span></h1>
+    <p class="lede">A backtest auditor for Indian markets. Give it prices and a set of trading strategies, and it shows how much of the backtest is real and how much comes from lookahead bias, missing costs, selection luck and overfitting.</p>
+  </header>
+
+  <section class="stats">
+    <div class="stat"><b class="warm">+7.2 pts</b><p>a year of NIFTY 50 buy-and-hold return that comes only from using today's 50 stocks</p></div>
+    <div class="stat"><b>0 of 28</b><p>popular strategy settings that earn more than buy-and-hold when tested honestly</p></div>
+    <div class="stat"><b>0.88 → 0.62</b><p>best backtest Sharpe ratio, against the honest walk-forward Sharpe</p></div>
+    <div class="stat"><b>359th of 419</b><p>where 2008–2017's best moving-average setting ranked over 2017–2026</p></div>
+  </section>
+
+  <h2>Reports</h2>
+  <div class="reports">
+    <a class="report flagship" href="survivorship_study.html">
+      <span class="tag">Flagship study</span>
+      <h3>Survivorship bias in NIFTY 50 backtests</h3>
+      <p>The index rebuilt as it really was on every trading day since April 2016: 19 changes, 78 stocks, including merged and demoted ones. The same 28 strategy settings, tested both ways.</p>
+      <span class="go">Open the study →</span>
+    </a>
+    <a class="report" href="nifty50_report.html">
+      <span class="tag">Audit</span>
+      <h3>Backtest integrity report</h3>
+      <p>71 strategies on 17.5 years of NIFTY 50 closes, checked for lookahead, Indian delivery costs, Deflated Sharpe, overfitting (PBO) and walk-forward performance.</p>
+      <span class="go">Open the report →</span>
+    </a>
+    <a class="report" href="nifty50_landscape.html">
+      <span class="tag">Interactive 3D</span>
+      <h3>Strategy landscape</h3>
+      <p>419 moving-average settings as a surface against buy-and-hold. Change the measure, the fee level and the years to watch the winners move.</p>
+      <span class="go">Open the landscape →</span>
+    </a>
+  </div>
+
+  <h2>What it checks</h2>
+  <ul class="checks">
+    <li><strong>Lookahead bias.</strong> Reruns every strategy on truncated data and quarantines any whose past signals change when the future is added.</li>
+    <li><strong>Transaction costs.</strong> STT, stamp duty, exchange fees, GST, DP charges and slippage on Indian delivery trades.</li>
+    <li><strong>Selection luck.</strong> The Deflated Sharpe ratio, accounting for every strategy that was tried.</li>
+    <li><strong>Overfitting.</strong> Probability of backtest overfitting across 252 train/test splits, and a walk-forward test with bootstrap intervals.</li>
+  </ul>
+
+  <h2>Run it yourself</h2>
+  <pre>pip install "git+https://github.com/acftw/honest-alpha"
+honest-alpha survivorship --out survivorship.html   <span class="c"># the NIFTY 50 study</span>
+honest-alpha leak-demo                              <span class="c"># watch it catch two cheating strategies</span></pre>
+
+  <footer>Built by Agastya Chavan · MIT licence · Not investment advice.</footer>
+</div>
+</body>
+</html>
